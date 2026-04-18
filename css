@@ -1,0 +1,29 @@
+body{
+  font-family: Arial;
+  text-align:center;
+  background:#111;
+  color:white;
+}
+
+.container{
+  margin-top:20px;
+}
+
+canvas{
+  background:#222;
+  border-radius:50%;
+}
+
+input, button{
+  margin:10px;
+  padding:10px;
+  font-size:16px;
+  border:none;
+  border-radius:8px;
+}
+
+button{
+  background:orange;
+  color:black;
+  cursor:pointer;
+}
